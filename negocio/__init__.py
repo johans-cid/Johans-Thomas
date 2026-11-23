@@ -1,0 +1,1 @@
+from negocio.negocio_paciente import procesar_listado_pacientes, crear_objeto_paciente, modificar_objeto_paciente, deshabilitar_objeto_paciente, paciente_por_run
